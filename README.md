@@ -71,4 +71,4 @@ Under **Authentication mode** in the menu, FreeOTP+ supports three modes:
   * **Aegis JSON**: Supports plaintext and password-encrypted (`scrypt` + AES-256-GCM) [Aegis Authenticator](https://github.com/beemdevelopment/Aegis) JSON vaults (`Aegis JSON`), preserving TOTP/HOTP/Steam entries, mapping Aegis groups to FreeOTP+ categories, importing embedded custom icons (`PNG`, `JPEG`, `WEBP`, `SVG`), and offering **Append** (top of list) or **Replace all** options.
 * **Custom Token Images Backup (`.zip`)**:
   * Built-in icons selected via **Choose built-in icon** are stored as portable references inside JSON and Key URI backups automatically.
-  * User-uploaded custom raster/SVG token icons can be exported and restored across devices via **Export -> Token images** and **Import -> Token images**.
+  * User-uploaded custom raster/SVG token icons can be exported and restored across devices via **Export -> Token images** and **Import -> Token images**. 
